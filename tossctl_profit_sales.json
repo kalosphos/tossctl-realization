@@ -1,0 +1,16 @@
+{
+  "type": "sales",
+  "earning_amount": {
+    "krw": 29361571,
+    "usd": 29344447.620541
+  },
+  "earning_rate": {
+    "krw": 13.8,
+    "usd": 13.8
+  },
+  "purchase_amount": {
+    "krw": 212733103,
+    "usd": 212614295.41
+  },
+  "fetched_at": "2026-08-12T08:26:31.331175+09:00"
+}

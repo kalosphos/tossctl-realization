@@ -1,0 +1,15 @@
+{
+  "type": "account-interest",
+  "earning_amount": {
+    "krw": 18266
+  },
+  "earning_rate": {
+    "krw": 0,
+    "usd": 0
+  },
+  "purchase_amount": {
+    "krw": 0,
+    "usd": 0
+  },
+  "fetched_at": "2026-08-12T00:48:48.926941+09:00"
+}

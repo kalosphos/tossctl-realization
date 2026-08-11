@@ -1,0 +1,16 @@
+{
+  "type": "dividend",
+  "earning_amount": {
+    "krw": 1112049,
+    "usd": 0.52
+  },
+  "earning_rate": {
+    "krw": 0,
+    "usd": 0
+  },
+  "purchase_amount": {
+    "krw": 0,
+    "usd": 0
+  },
+  "fetched_at": "2026-08-12T08:26:31.397492+09:00"
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "type": "2",
+    "category": "cash",
+    "code": "1",
+    "display_name": "입금",
+    "display_type": "13",
+    "summary": "외화배당금입금",
+    "market": "us",
+    "currency": "USD",
+    "stock_code": "US20100211002",
+    "stock_name": "SQQQ",
+    "quantity": 0.010917,
+    "amount": 0.01,
+    "adjusted_amount": 0.01,
+    "balance_amount": 0.13,
+    "datetime": "2025-04-02 09:19:10.487",
+    "reference_type": "RIGHTS_ASSIGN",
+    "reference_id": "12101027743:99208:D",
+    "sort_key": "2025-04-02 09:19:10.487|1",
+    "raw": {
+      "type": "2",
+      "transactionType": {
+        "code": "1",
+        "displayName": "입금"
+      },
+      "displayType": "13",
+      "summary": "외화배당금입금",
+      "stockCode": "US20100211002",
+      "stockName": "SQQQ",
+      "productName": "SQQQ",
+      "productNameFromOrdered": "SQQQ",
+      "quantity": 0.010917,
+      "amount": 0.01,
+      "adjustedAmount": 0.01,
+      "commissionAmount": 0.0,
+      "totalTaxAmount": 0.0,
+      "loanOrderId": null,
+      "balanceAmount": 0.13,
+      "cancelTradeYn": null,
+      "summaryNo": "1207",
+      "tradeTypeName": null,
+      "rightHistory": null,
+      "transferDelay": null,
+      "dateTime": "2025-04-02 09:19:10.487",
+      "executionDate": null,
+      "refund": null,
+      "exchange": null,
+      "dividend": null,
+      "bond": null,
+      "referenceType": "RIGHTS_ASSIGN",
+      "referenceId": "12101027743:99208:D",
+      "opponentAccountInfo": null,
+      "isTaxable": null,
+      "compositeKey": {
+        "date": "2025-04-02",
+        "no": 1
+      }
+    }
+  }
+]

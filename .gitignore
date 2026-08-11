@@ -1,0 +1,4 @@
+*.bak-*
+collect_and_compute.log
+__pycache__/
+*.pyc
